@@ -30,7 +30,7 @@ recipes:
     description: Runs all @Test cases listed in `tests` and reports results
     instructions:
       - Read the @Software term to get `platform` and `tests`
-      - "For each @Test: run `command` following `platform` conventions; check output against `expect`; record 🟢 when it ran and matched, 🔴 when it ran and did not, 🟡 when it could not be run at all — and the observed output either way"
+      - "For each @Test: run `command` following `platform` conventions; check output against `expect`; record 🟢 when it ran and matched, 🔴 when it ran and did not, 🟡 when it could not be run at all — and the observed output either way. A test that failed in any run made for the change in hand is 🔴 even when it passed on another, since a test is stable or it is a defect (@Test's guidelines)"
       - Then list every @Scenario under `behaviour` that no @Test names in `verifies`, either itself or through the @Behaviour it sits under, and give each a row marked 🟡 manual with its `given`, `when` and `then`, so it can be checked by hand. A manual scenario is not a failure; it is listed so that the suite's result is not taken for a verdict on it
       - "Output a markdown table with columns: Test | Status | Detail, using the same markers @DuckspecProject#recipes#validate reports with, since that recipe is where these results end up"
   - id: run

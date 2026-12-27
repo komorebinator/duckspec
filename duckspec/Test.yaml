@@ -1,5 +1,7 @@
 description: A named test case that verifies a @Software component behaves as expected.
 extends: "@Term"
+guidelines:
+  - "Every test is stable: it passes or fails by what it checks, never by timing, order or chance. A test that fails in one run and passes in another has found a defect — in the test, or in what it tests — and it is fixed at once, before the change in hand moves on: a pass on a second run is never taken as a pass, and a flaky test is never left for later or passed over as unrelated to the change. A flaky test checks nothing — its failures stop being read, and the day one of them is real nobody looks."
 properties:
   - id: command
     description: command to run following the software's `platform` conventions
